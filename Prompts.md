@@ -1,0 +1,6 @@
+1) Act as a friendly teacher.Explain the topic internship for beginners.write exactly 4 simple lines explaining what internship are and their benefits.Use easy English present the answer in 4 separate lines.
+2) create a 6 slide presentation outline on the topic Firewall for faculty members.include a suitable title and 4 important points on each slide .Use simple, clear and professional language.
+3) Design an attractive Farewell Party poster with a green and white colour theme.include the data ,time and venue clearly.make the poster beautiful, creative and easy to read.
+4) write a C program to check whether a given year is a leap year or not.include comments on each line of the program and explain the code in simple language
+5) Act as a professional email writer.write an apology email to a professor for missing a class.use simple, respectful english and exactly 5 sentences.present it in formal email format with a subject, greeting,body and closing.Do not invent a reason for the absence
+6) Act as a civil engineering project guide.suggest exactly 5 simple mini project ideas related to education for a first year civil engineering student .use easy English.present the answer in a table with two columns: project title and one line description.ensure all ideas are suitable for beginners
